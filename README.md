@@ -7,7 +7,7 @@ Aplicativo educacional da E.M.E.F. Pedro de Queiroz Ferreira, preparado para Web
 ## Créditos
 - Idealização e orientação pedagógica: **Prof. Cleilson Paiva** — Professor de História e Gestor Escolar
 - Projeto digital e desenvolvimento: **Prof. Carlos André Tavares de Lima** — Professor de Geografia, Administração Escolar e Criador de Projetos Digitais Educativos
-- Alunos do projeto: **Antônio Anselmo e Gabrielly Rodrigues — 8º ano**
+- Alunos do projeto: **alunos do 8º ano**
 - Escola: **E.M.E.F. Pedro de Queiroz Ferreira**
 
 ## O que está incluído

@@ -1,5 +1,5 @@
-const CORE = "dupla-exclusao-core-v11";
-const FULL = "dupla-exclusao-full-v11";
+const CORE = "dupla-exclusao-core-v12";
+const FULL = "dupla-exclusao-full-v12";
 
 const core = [
   "./",
